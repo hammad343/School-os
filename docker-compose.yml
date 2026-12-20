@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: school
+      POSTGRES_PASSWORD: school
+      POSTGRES_DB: school_os
+    ports:
+      - "5432:5432"
+    volumes:
+      - school_os_data:/var/lib/postgresql/data
+
+volumes:
+  school_os_data:
